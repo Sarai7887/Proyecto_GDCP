@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 120" width="100%" height="100%">
+  <!-- Círculo de fondo sutil -->
+  <circle cx="65" cy="60" r="50" fill="none" stroke="#2B93B2" stroke-width="1.5" stroke-dasharray="3 3" opacity="0.4"/>
+  
+  <!-- Icono de Árbol / Persona de Bienestar (Monograma MH) -->
+  <g transform="translate(30, 25)">
+    <!-- Tallo y Brazos / Silueta Humana -->
+    <path d="M 35 65 C 35 45, 20 40, 15 30 C 25 32, 32 40, 35 48 C 38 40, 45 32, 55 30 C 50 40, 35 45, 35 65 Z" fill="#2B93B2"/>
+    
+    <!-- Cabeza / Brote Central -->
+    <circle cx="35" cy="22" r="4.5" fill="#2B93B2"/>
+    
+    <!-- Hojas / Copa del Árbol -->
+    <path d="M 35 14 C 31 6, 25 8, 22 14 C 28 16, 32 14, 35 14 Z" fill="#58B8CA"/>
+    <path d="M 35 14 C 39 6, 45 8, 48 14 C 42 16, 38 14, 35 14 Z" fill="#58B8CA"/>
+    <path d="M 20 22 C 12 18, 10 24, 15 28 C 18 24, 18 22, 20 22 Z" fill="#7ECECC"/>
+    <path d="M 50 22 C 58 18, 60 24, 55 28 C 52 24, 52 22, 50 22 Z" fill="#7ECECC"/>
+    
+    <!-- Iniciales MH dentro del icono -->
+    <text x="35" y="55" font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="bold" fill="#0A5870" text-anchor="middle">MH</text>
+  </g>
+
+  <!-- Texto Principal: MentalHealth -->
+  <text x="135" y="62" font-family="'Segoe UI', 'Georgia', serif" font-size="42" font-weight="500" fill="#2B93B2" letter-spacing="0.5">
+    MentalHealth
+  </text>
+  
+  <!-- Subtexto: & CARE -->
+  <text x="138" y="90" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="300" fill="#758A99" letter-spacing="6">
+    &amp; CARE
+  </text>
+</svg>

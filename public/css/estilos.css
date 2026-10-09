@@ -1,0 +1,240 @@
+/* ===================================================
+   1. VARIABLES GLOBALES DE COLOR
+   =================================================== */
+:root {
+  --color-brand: #2B93B2;         /* Turquesa principal del logo */
+  --color-brand-hover: #22768F;    /* Turquesa estado hover */
+  --color-brand-dark: #1E6C84;     /* Turquesa oscuro para contrastes */
+  --color-texto-menu: #666666;     /* Gris para enlaces de navegación */
+  --color-texto-disclaimer: #555555;
+  --color-fondo-gris: #F7F8F9;    /* Gris suave para cajas */
+}
+
+/* ===================================================
+   2. ESTILOS GENERALES Y CUERPO
+   =================================================== */
+body {
+  background-color: #ffffff;
+  color: #333333;
+}
+
+/* ===================================================
+   3. OVERRIDES GENERALES DE BOOTSTRAP
+   =================================================== */
+
+/* Texto principal */
+.text-primary {
+  color: var(--color-brand) !important;
+}
+
+/* Botones Principales */
+.btn-primary {
+  background-color: var(--color-brand) !important;
+  border-color: var(--color-brand) !important;
+  color: #ffffff !important;
+}
+
+.btn-primary:hover, 
+.btn-primary:focus, 
+.btn-primary:active {
+  background-color: var(--color-brand-hover) !important;
+  border-color: var(--color-brand-hover) !important;
+}
+
+/* Botones Secundarios Outline */
+.btn-outline-primary {
+  color: var(--color-brand) !important;
+  border-color: var(--color-brand) !important;
+}
+
+.btn-outline-primary:hover,
+.btn-outline-primary:focus,
+.btn-outline-primary:active {
+  background-color: var(--color-brand) !important;
+  border-color: var(--color-brand) !important;
+  color: #ffffff !important;
+}
+
+/* Fondos Azules */
+.bg-primary {
+  background-color: var(--color-brand) !important;
+}
+
+/* Acordeón (FAQs) */
+.accordion-button:not(.collapsed) {
+  color: var(--color-brand) !important;
+  background-color: rgba(43, 147, 178, 0.1) !important;
+}
+
+.accordion-button:focus {
+  border-color: var(--color-brand) !important;
+  box-shadow: 0 0 0 0.25rem rgba(43, 147, 178, 0.25) !important;
+}
+
+/* Campos de Formulario */
+.form-control:focus, 
+.form-select:focus {
+  border-color: var(--color-brand) !important;
+  box-shadow: 0 0 0 0.25rem rgba(43, 147, 178, 0.25) !important;
+}
+
+/* ===================================================
+   4. NAVEGACIÓN Y HEADER
+   =================================================== */
+
+/* Enlaces del menú superior */
+.nav-link-custom {
+  color: var(--color-texto-menu) !important;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 8px 0 !important;
+  transition: color 0.2s ease-in-out;
+}
+
+.nav-link-custom:hover,
+.nav-link-custom.active {
+  color: var(--color-brand) !important;
+}
+
+.nav-link-custom.active {
+  font-weight: 700;
+}
+
+/* Botón AGENDAR CITA / BOOK NOW */
+.btn-agendar-custom {
+  background-color: var(--color-brand) !important;
+  border: none;
+  border-radius: 2px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.btn-agendar-custom:hover {
+  background-color: var(--color-brand-hover) !important;
+  color: #ffffff !important;
+}
+
+/* Desplegables / Dropdowns */
+.dropdown-menu,
+.dropdown-menu-custom {
+  background-color: #ffffff;
+  border: none !important;
+  border-top: 3px solid var(--color-brand) !important;
+  border-radius: 0 0 4px 4px !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08) !important;
+  padding: 12px 0;
+}
+
+.dropdown-item-custom {
+  color: var(--color-texto-menu) !important;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  padding: 10px 20px;
+  transition: all 0.2s ease-in-out;
+}
+
+.dropdown-item-custom:hover {
+  background-color: #f8f9fa;
+  color: var(--color-brand) !important;
+}
+
+/* ===================================================
+   5. SECCIÓN DISCLAIMER Y FOOTER
+   =================================================== */
+
+/* Sección de Aviso Gris Soft */
+.seccion-disclaimer,
+.bg-gris-suave {
+  background-color: var(--color-fondo-gris) !important;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.disclaimer-titulo {
+  color: var(--color-brand);
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+.disclaimer-texto {
+  color: var(--color-texto-disclaimer);
+  max-width: 850px;
+  margin: 0 auto 15px auto;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* Footer Azul Turquesa */
+footer,
+.site-footer {
+  background-color: var(--color-brand) !important;
+  color: #ffffff !important;
+  padding: 40px 0 20px 0;
+}
+
+footer h1, footer h2, footer h3, footer h4, footer h5, footer h6,
+footer a, footer p, footer span {
+  color: #ffffff !important;
+}
+
+footer a:hover {
+  color: #E0F2F1 !important;
+  text-decoration: underline;
+}
+
+/* Botón flotante para subir */
+.btn-back-to-top {
+  background-color: var(--color-brand-dark);
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+}
+
+/* ===================================================
+   RECUADRO DE AVISO LEGAL / DISCLAIMER
+   =================================================== */
+
+.disclaimer-card {
+  background-color: var(--color-fondo-gris) !important; /* #F7F8F9 */
+  border: 1px solid #E2E8F0;
+  border-left: 5px solid var(--color-brand) !important; /* Línea acentuada en turquesa */
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+  padding: 30px;
+}
+
+.disclaimer-titulo {
+  color: var(--color-brand) !important; /* #2B93B2 */
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  font-size: 1.05rem;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}
+
+.disclaimer-texto {
+  color: #555555;
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+/* ===================================================
+   TARJETA DISCLAIMER CON LÍNEA TURQUESA LATERAL
+   =================================================== */
+.card-disclaimer-destacado {
+  background-color: #ffffff !important;
+  border: none !important;
+  border-left: 5px solid var(--color-brand) !important; /* Línea lateral turquesa */
+  border-radius: 6px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
