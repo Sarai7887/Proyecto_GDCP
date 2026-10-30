@@ -2,42 +2,85 @@
 
 use Illuminate\Support\Facades\Route;
 
+/*
+|--------------------------------------------------------------------------
+| Web Routes - MentalHealth & Care Portal
+|--------------------------------------------------------------------------
+*/
+
+// 1. Inicio
 Route::get('/', function () {
     return view('index');
+})->name('inicio');
+
+// 2. Servicios y Áreas de Atención
+Route::get('/servicios', function () {
+    return view('servicios');
+})->name('servicios');
+
+Route::get('/especialidades', function () {
+    return view('servicios');
+});
+
+// 3. Directorio de Especialistas (Terapeutas / Médicos)
+Route::get('/terapeutas', function () {
+    return view('terapeutas');
+})->name('terapeutas');
+
+Route::get('/equipo', function () {
+    return view('terapeutas');
+});
+
+// 4. Agendar Cita / Sesión
+Route::get('/citas', function () {
+    return view('citas');
+})->name('citas');
+
+Route::get('/agendar', function () {
+    return redirect('/citas');
+});
+
+// 5. Guía del Paciente (Primera Sesión y Horarios)
+Route::get('/guia-paciente', function () {
+    return view('guia-paciente');
+})->name('guia.paciente');
+
+Route::get('/primer-paso', function () {
+    return redirect('/guia-paciente');
 });
 
 Route::get('/nosotros', function () {
-    return view('nosotros');
+    return redirect('/guia-paciente');
 });
 
-Route::get('/especialidades', function () {
-    return view('especialidades');
-});
-
-Route::get('/equipo', function () {
-    return view('equipo');
-});
-
-Route::get('/locaciones', function () {
-    return view('locaciones');
-});
-
+// 6. Recursos, Ejercicios de Calma y Artículos
 Route::get('/recursos', function () {
+    return view('recursos');
+})->name('recursos');
+
+Route::get('/blog', function () {
     return view('recursos');
 });
 
-Route::get('/blog', function () {
-    return view('blog');
-});
-
-Route::get('/contacto', function () {
-    return view('contacto');
-});
+// 7. Preguntas Frecuentes (FAQ)
+Route::get('/preguntas', function () {
+    return view('preguntas');
+})->name('preguntas');
 
 Route::get('/faqs', function () {
-    return view('faqs');
+    return view('preguntas');
 });
 
+// 8. Contacto, Sedes y Línea de Apoyo
+Route::get('/contacto', function () {
+    return view('contacto');
+})->name('contacto');
+
+Route::get('/locaciones', function () {
+    return redirect('/contacto');
+});
+
+// 9. Políticas de Privacidad y Marco Ético
 Route::get('/politicas', function () {
     return view('politicas');
-});
+})->name('politicas');
