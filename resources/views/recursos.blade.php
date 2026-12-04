@@ -320,39 +320,41 @@
 
   <!-- 3. MATERIALES DESCARGABLES (PDFs REALES + VISTA PREVIA) -->
   <section class="py-16 bg-arena-50 border-t border-slate-100">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       
-      <div class="text-center mb-10">
+      <div class="text-center mb-12">
         <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mb-3">
           Materiales Descargables Gratuitos
         </h2>
-        <p class="text-base sm:text-lg text-slate-600 leading-relaxed">
+        <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl mx-auto">
           Visualiza la información aquí mismo o descarga los archivos PDF listos para guardar o imprimir para tu diario emocional.
         </p>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
         
         <!-- Material 1 -->
-        <div class="bg-white p-6 rounded-2xl border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-sm hover:shadow-md transition">
-          <div class="flex items-center gap-4">
-            <div class="w-12 h-12 rounded-xl bg-red-100 text-red-600 flex items-center justify-center text-xl shrink-0">
+        <div class="bg-white p-8 rounded-3xl border border-slate-200 flex flex-col justify-between gap-6 shadow-sm hover:shadow-md transition">
+          <div class="flex items-start gap-4">
+            <div class="w-14 h-14 rounded-2xl bg-red-100 text-red-600 flex items-center justify-center text-2xl shrink-0">
               <i class="fa-regular fa-file-pdf"></i>
             </div>
-            <div>
-              <h4 class="text-base font-bold text-slate-800">Plantilla de Autorregistro TCC</h4>
-              <p class="text-sm text-slate-600 leading-relaxed">Situación → Pensamiento → Emoción → Conducta</p>
+            <div class="min-w-0 flex-1">
+              <h4 class="text-lg font-bold text-slate-800">Plantilla de Autorregistro TCC</h4>
+              <p class="text-sm sm:text-base text-slate-600 leading-relaxed mt-1">
+                Situación → Pensamiento → Emoción → Conducta
+              </p>
             </div>
           </div>
-          <div class="flex items-center gap-2 shrink-0">
+          <div class="flex items-center justify-end gap-3 pt-4 border-t border-slate-100">
             <button type="button" onclick="abrirPreviewMaterial('tcc')"
-                    class="bg-slate-50 hover:bg-slate-100 text-slate-700 font-bold text-sm px-3.5 py-2 rounded-xl border border-slate-200 transition cursor-pointer">
+                    class="bg-slate-50 hover:bg-slate-100 text-slate-700 font-bold text-sm px-4 py-2.5 rounded-xl border border-slate-200 transition cursor-pointer">
               Ver info
             </button>
             <a href="{{ asset('docs/plantilla-autorregistro-tcc.pdf') }}"
                download="Plantilla_Autorregistro_TCC.pdf"
                onclick="mostrarToastDescarga('Plantilla de Autorregistro TCC (PDF)')"
-               class="inline-flex items-center gap-1.5 bg-calma-500 hover:bg-calma-600 text-white font-bold text-sm px-4 py-2 rounded-xl shadow-xs transition">
+               class="inline-flex items-center gap-2 bg-calma-500 hover:bg-calma-600 text-white font-bold text-sm px-5 py-2.5 rounded-xl shadow-xs transition">
               <i class="fa-solid fa-download"></i>
               <span>Descargar</span>
             </a>
@@ -360,25 +362,27 @@
         </div>
 
         <!-- Material 2 -->
-        <div class="bg-white p-6 rounded-2xl border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-sm hover:shadow-md transition">
-          <div class="flex items-center gap-4">
-            <div class="w-12 h-12 rounded-xl bg-red-100 text-red-600 flex items-center justify-center text-xl shrink-0">
+        <div class="bg-white p-8 rounded-3xl border border-slate-200 flex flex-col justify-between gap-6 shadow-sm hover:shadow-md transition">
+          <div class="flex items-start gap-4">
+            <div class="w-14 h-14 rounded-2xl bg-red-100 text-red-600 flex items-center justify-center text-2xl shrink-0">
               <i class="fa-regular fa-file-pdf"></i>
             </div>
-            <div>
-              <h4 class="text-base font-bold text-slate-800">Guía de Higiene del Sueño</h4>
-              <p class="text-sm text-slate-600 leading-relaxed">10 Pautas para conciliar un descanso reparador</p>
+            <div class="min-w-0 flex-1">
+              <h4 class="text-lg font-bold text-slate-800">Guía de Higiene del Sueño</h4>
+              <p class="text-sm sm:text-base text-slate-600 leading-relaxed mt-1">
+                10 Pautas para conciliar un descanso reparador
+              </p>
             </div>
           </div>
-          <div class="flex items-center gap-2 shrink-0">
+          <div class="flex items-center justify-end gap-3 pt-4 border-t border-slate-100">
             <button type="button" onclick="abrirPreviewMaterial('higiene')"
-                    class="bg-slate-50 hover:bg-slate-100 text-slate-700 font-bold text-sm px-3.5 py-2 rounded-xl border border-slate-200 transition cursor-pointer">
+                    class="bg-slate-50 hover:bg-slate-100 text-slate-700 font-bold text-sm px-4 py-2.5 rounded-xl border border-slate-200 transition cursor-pointer">
               Ver info
             </button>
             <a href="{{ asset('docs/guia-higiene-sueno.pdf') }}"
                download="Guia_Higiene_del_Sueno.pdf"
                onclick="mostrarToastDescarga('Guía de Higiene del Sueño (PDF)')"
-               class="inline-flex items-center gap-1.5 bg-calma-500 hover:bg-calma-600 text-white font-bold text-sm px-4 py-2 rounded-xl shadow-xs transition">
+               class="inline-flex items-center gap-2 bg-calma-500 hover:bg-calma-600 text-white font-bold text-sm px-5 py-2.5 rounded-xl shadow-xs transition">
               <i class="fa-solid fa-download"></i>
               <span>Descargar</span>
             </a>
@@ -386,25 +390,27 @@
         </div>
 
         <!-- Material 3 -->
-        <div class="bg-white p-6 rounded-2xl border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-sm hover:shadow-md transition">
-          <div class="flex items-center gap-4">
-            <div class="w-12 h-12 rounded-xl bg-red-100 text-red-600 flex items-center justify-center text-xl shrink-0">
+        <div class="bg-white p-8 rounded-3xl border border-slate-200 flex flex-col justify-between gap-6 shadow-sm hover:shadow-md transition">
+          <div class="flex items-start gap-4">
+            <div class="w-14 h-14 rounded-2xl bg-red-100 text-red-600 flex items-center justify-center text-2xl shrink-0">
               <i class="fa-regular fa-file-pdf"></i>
             </div>
-            <div>
-              <h4 class="text-base font-bold text-slate-800">Plan de Calma para Crisis de Ansiedad</h4>
-              <p class="text-sm text-slate-600 leading-relaxed">Protocolo rápido 4-7-8 y anclaje 5-4-3-2-1</p>
+            <div class="min-w-0 flex-1">
+              <h4 class="text-lg font-bold text-slate-800">Plan de Calma para Crisis de Ansiedad</h4>
+              <p class="text-sm sm:text-base text-slate-600 leading-relaxed mt-1">
+                Protocolo rápido 4-7-8 y anclaje 5-4-3-2-1
+              </p>
             </div>
           </div>
-          <div class="flex items-center gap-2 shrink-0">
+          <div class="flex items-center justify-end gap-3 pt-4 border-t border-slate-100">
             <button type="button" onclick="abrirPreviewMaterial('crisis')"
-                    class="bg-slate-50 hover:bg-slate-100 text-slate-700 font-bold text-sm px-3.5 py-2 rounded-xl border border-slate-200 transition cursor-pointer">
+                    class="bg-slate-50 hover:bg-slate-100 text-slate-700 font-bold text-sm px-4 py-2.5 rounded-xl border border-slate-200 transition cursor-pointer">
               Ver info
             </button>
             <a href="{{ asset('docs/plan-calma-crisis-ansiedad.pdf') }}"
                download="Plan_Calma_Crisis_Ansiedad.pdf"
                onclick="mostrarToastDescarga('Plan de Calma para Crisis de Ansiedad (PDF)')"
-               class="inline-flex items-center gap-1.5 bg-calma-500 hover:bg-calma-600 text-white font-bold text-sm px-4 py-2 rounded-xl shadow-xs transition">
+               class="inline-flex items-center gap-2 bg-calma-500 hover:bg-calma-600 text-white font-bold text-sm px-5 py-2.5 rounded-xl shadow-xs transition">
               <i class="fa-solid fa-download"></i>
               <span>Descargar</span>
             </a>
@@ -412,25 +418,27 @@
         </div>
 
         <!-- Material 4 -->
-        <div class="bg-white p-6 rounded-2xl border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-sm hover:shadow-md transition">
-          <div class="flex items-center gap-4">
-            <div class="w-12 h-12 rounded-xl bg-red-100 text-red-600 flex items-center justify-center text-xl shrink-0">
+        <div class="bg-white p-8 rounded-3xl border border-slate-200 flex flex-col justify-between gap-6 shadow-sm hover:shadow-md transition">
+          <div class="flex items-start gap-4">
+            <div class="w-14 h-14 rounded-2xl bg-red-100 text-red-600 flex items-center justify-center text-2xl shrink-0">
               <i class="fa-regular fa-file-pdf"></i>
             </div>
-            <div>
-              <h4 class="text-base font-bold text-slate-800">Rueda Emocional y Diario de Autocuidado</h4>
-              <p class="text-sm text-slate-600 leading-relaxed">Registro semanal de emociones y gratitud</p>
+            <div class="min-w-0 flex-1">
+              <h4 class="text-lg font-bold text-slate-800">Rueda Emocional y Diario de Autocuidado</h4>
+              <p class="text-sm sm:text-base text-slate-600 leading-relaxed mt-1">
+                Registro semanal de emociones y gratitud
+              </p>
             </div>
           </div>
-          <div class="flex items-center gap-2 shrink-0">
+          <div class="flex items-center justify-end gap-3 pt-4 border-t border-slate-100">
             <button type="button" onclick="abrirPreviewMaterial('diario')"
-                    class="bg-slate-50 hover:bg-slate-100 text-slate-700 font-bold text-sm px-3.5 py-2 rounded-xl border border-slate-200 transition cursor-pointer">
+                    class="bg-slate-50 hover:bg-slate-100 text-slate-700 font-bold text-sm px-4 py-2.5 rounded-xl border border-slate-200 transition cursor-pointer">
               Ver info
             </button>
             <a href="{{ asset('docs/diario-emocional-gratitud.pdf') }}"
                download="Diario_Emocional_Autocuidado.pdf"
                onclick="mostrarToastDescarga('Rueda Emocional y Diario de Autocuidado (PDF)')"
-               class="inline-flex items-center gap-1.5 bg-calma-500 hover:bg-calma-600 text-white font-bold text-sm px-4 py-2 rounded-xl shadow-xs transition">
+               class="inline-flex items-center gap-2 bg-calma-500 hover:bg-calma-600 text-white font-bold text-sm px-5 py-2.5 rounded-xl shadow-xs transition">
               <i class="fa-solid fa-download"></i>
               <span>Descargar</span>
             </a>
