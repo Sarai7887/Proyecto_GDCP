@@ -85,4 +85,9 @@ Route::get('/politicas', function () {
     return view('politicas');
 })->name('politicas');
 
+// 10. Términos y Condiciones de Servicio
+Route::get('/terminos', function () {
+    return view('terminos');
+})->name('terminos');
+
 Route::view('/bootstrap', 'bootstrap');

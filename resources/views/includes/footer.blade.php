@@ -148,7 +148,7 @@
         <a href="{{ url('/politicas') }}" class="hover:text-calma-300 transition underline underline-offset-4 text-sm">
           Aviso de Privacidad & NOM de Salud
         </a>
-        <a href="{{ url('/preguntas') }}" class="hover:text-calma-300 transition underline underline-offset-4 text-sm">
+        <a href="{{ url('/terminos') }}" class="hover:text-calma-300 transition underline underline-offset-4 text-sm">
           Términos de Servicio
         </a>
       </div>
