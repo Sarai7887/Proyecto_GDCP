@@ -30,7 +30,7 @@
           <span class="text-xs font-bold text-slate-500 uppercase tracking-wider mr-1">Filtrar por:</span>
           
           <!-- Filtro Especialidad -->
-          <select id="filter-especialidad" class="text-xs sm:text-sm font-medium bg-arena-50 border border-slate-200 rounded-xl px-3.5 py-2 text-slate-700 focus:outline-none focus:ring-2 focus:ring-calma-500">
+          <select id="filter-especialidad" class="text-base sm:text-sm font-medium bg-arena-50 border border-slate-200 rounded-xl px-4 py-2.5 text-slate-700 focus:outline-none focus:ring-2 focus:ring-calma-500">
             <option value="todos">Todas las Especialidades</option>
             <option value="ansiedad">Ansiedad y Depresión</option>
             <option value="pareja">Pareja y Familia</option>
@@ -39,22 +39,22 @@
           </select>
 
           <!-- Filtro Modalidad -->
-          <select id="filter-modalidad" class="text-xs sm:text-sm font-medium bg-arena-50 border border-slate-200 rounded-xl px-3.5 py-2 text-slate-700 focus:outline-none focus:ring-2 focus:ring-calma-500">
+          <select id="filter-modalidad" class="text-base sm:text-sm font-medium bg-arena-50 border border-slate-200 rounded-xl px-4 py-2.5 text-slate-700 focus:outline-none focus:ring-2 focus:ring-calma-500">
             <option value="todos">Cualquier Modalidad</option>
             <option value="online">En Línea (Videollamada)</option>
             <option value="presencial">Presencial en Consultorio</option>
           </select>
 
           <!-- Botón Limpiar -->
-          <button id="btn-reset-filters" class="text-xs text-calma-600 hover:text-calma-800 font-bold px-2 py-1 transition flex items-center gap-1">
+          <button id="btn-reset-filters" class="text-sm text-calma-600 hover:text-calma-800 font-bold px-3 py-1.5 rounded-lg hover:bg-calma-50 transition flex items-center gap-1.5 cursor-pointer">
             <i class="fa-solid fa-rotate-left"></i> Limpiar filtros
           </button>
         </div>
 
         <!-- Contador de Resultados -->
-        <div class="text-xs font-semibold text-slate-500 flex items-center gap-2">
+        <div class="text-sm font-semibold text-slate-600 flex items-center gap-2">
           <span>Mostrando:</span>
-          <span id="therapist-count" class="bg-calma-100 text-calma-800 px-2 py-0.5 rounded-full font-bold">5 especialistas</span>
+          <span id="therapist-count" class="bg-calma-100 text-calma-800 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">5 especialistas</span>
         </div>
 
       </div>
@@ -69,7 +69,7 @@
       <div id="therapists-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
         
         <!-- Especialista 1: Dra. María Fernández -->
-        <div class="therapist-card bg-white rounded-3xl p-7 shadow-sm hover:shadow-tarjeta border border-slate-200/60 transition-all duration-300 flex flex-col justify-between"
+        <div class="therapist-card bg-white rounded-3xl p-8 shadow-sm hover:shadow-tarjeta border border-slate-200/60 transition-all duration-300 flex flex-col justify-between"
              data-especialidad="ansiedad"
              data-modalidad="online,presencial">
           <div>
@@ -83,45 +83,45 @@
               </div>
               <div>
                 <h3 class="text-lg font-bold text-slate-800 leading-snug">Dra. María Fernández</h3>
-                <p class="text-xs font-semibold text-calma-600">Psicóloga Clínica Sanitaria</p>
-                <span class="inline-block mt-1 text-[11px] bg-slate-100 text-slate-600 px-2 py-0.5 rounded-md font-mono">
+                <p class="text-sm font-semibold text-calma-600">Psicóloga Clínica Sanitaria</p>
+                <span class="inline-block mt-1 text-xs bg-slate-100 text-slate-600 px-2.5 py-0.5 rounded-md font-mono tracking-wider">
                   Céd. Prof. 8493021
                 </span>
               </div>
             </div>
 
-            <div class="mb-4">
-              <span class="text-xs font-bold text-slate-500 uppercase tracking-wider block mb-1">Enfoque:</span>
-              <p class="text-xs font-medium text-slate-700 bg-arena-50 p-2.5 rounded-xl border border-slate-100">
+            <div class="mb-5">
+              <span class="text-xs font-bold text-slate-500 uppercase tracking-wider block mb-1.5">Enfoque:</span>
+              <p class="text-sm font-medium text-slate-700 leading-relaxed bg-arena-50 p-3.5 rounded-xl border border-slate-100">
                 Terapia Cognitivo-Conductual (TCC), regulación emocional, crisis de pánico e insomnio.
               </p>
             </div>
 
-            <div class="space-y-1.5 text-xs text-slate-600 mb-6">
-              <div class="flex items-center gap-2">
+            <div class="space-y-2 text-sm text-slate-600 leading-relaxed mb-6">
+              <div class="flex items-center gap-2.5">
                 <i class="fa-solid fa-location-dot text-calma-500 w-4"></i>
                 <span>CUTONALA &amp; En Línea</span>
               </div>
-              <div class="flex items-center gap-2">
+              <div class="flex items-center gap-2.5">
                 <i class="fa-regular fa-clock text-calma-500 w-4"></i>
                 <span>Lun a Jue: 09:00 - 18:00 hrs</span>
               </div>
-              <div class="flex items-center gap-2">
+              <div class="flex items-center gap-2.5">
                 <i class="fa-solid fa-video text-calma-500 w-4"></i>
                 <span class="text-emerald-700 font-medium">Videollamada cifrada disponible</span>
               </div>
             </div>
           </div>
 
-          <a href="{{ url('/citas') }}?terapeuta=maria-fernandez" 
-             class="w-full text-center bg-calma-500 hover:bg-calma-600 text-white font-bold py-2.5 rounded-xl shadow-sm transition text-sm flex items-center justify-center gap-2">
-            <i class="fa-regular fa-calendar-check"></i>
-            <span>Agendar con Dra. María</span>
+          <a href="{{ url('/contacto') }}" 
+             class="w-full text-center bg-calma-500 hover:bg-calma-600 text-white font-bold py-3 rounded-xl shadow-sm transition text-sm sm:text-base flex items-center justify-center gap-2">
+            <i class="fa-solid fa-envelope"></i>
+            <span>Contactar con Dra. María</span>
           </a>
         </div>
 
         <!-- Especialista 2: Lic. Carlos Gómez -->
-        <div class="therapist-card bg-white rounded-3xl p-7 shadow-sm hover:shadow-tarjeta border border-slate-200/60 transition-all duration-300 flex flex-col justify-between"
+        <div class="therapist-card bg-white rounded-3xl p-8 shadow-sm hover:shadow-tarjeta border border-slate-200/60 transition-all duration-300 flex flex-col justify-between"
              data-especialidad="pareja"
              data-modalidad="online,presencial">
           <div>
@@ -134,45 +134,45 @@
               </div>
               <div>
                 <h3 class="text-lg font-bold text-slate-800 leading-snug">Lic. Carlos Gómez</h3>
-                <p class="text-xs font-semibold text-salvia-600">Psicoterapeuta de Pareja y Familia</p>
-                <span class="inline-block mt-1 text-[11px] bg-slate-100 text-slate-600 px-2 py-0.5 rounded-md font-mono">
+                <p class="text-sm font-semibold text-salvia-600">Psicoterapeuta de Pareja y Familia</p>
+                <span class="inline-block mt-1 text-xs bg-slate-100 text-slate-600 px-2.5 py-0.5 rounded-md font-mono tracking-wider">
                   Céd. Prof. 9382014
                 </span>
               </div>
             </div>
 
-            <div class="mb-4">
-              <span class="text-xs font-bold text-slate-500 uppercase tracking-wider block mb-1">Enfoque:</span>
-              <p class="text-xs font-medium text-slate-700 bg-arena-50 p-2.5 rounded-xl border border-slate-100">
+            <div class="mb-5">
+              <span class="text-xs font-bold text-slate-500 uppercase tracking-wider block mb-1.5">Enfoque:</span>
+              <p class="text-sm font-medium text-slate-700 leading-relaxed bg-arena-50 p-3.5 rounded-xl border border-slate-100">
                 Terapia Sistémica Familiar, resolución de conflictos afectivos y comunicación asertiva.
               </p>
             </div>
 
-            <div class="space-y-1.5 text-xs text-slate-600 mb-6">
-              <div class="flex items-center gap-2">
+            <div class="space-y-2 text-sm text-slate-600 leading-relaxed mb-6">
+              <div class="flex items-center gap-2.5">
                 <i class="fa-solid fa-location-dot text-salvia-500 w-4"></i>
                 <span>CUTONALA &amp; En Línea</span>
               </div>
-              <div class="flex items-center gap-2">
+              <div class="flex items-center gap-2.5">
                 <i class="fa-regular fa-clock text-salvia-500 w-4"></i>
                 <span>Mar a Sáb: 10:00 - 19:00 hrs</span>
               </div>
-              <div class="flex items-center gap-2">
+              <div class="flex items-center gap-2.5">
                 <i class="fa-solid fa-users text-salvia-500 w-4"></i>
                 <span class="text-emerald-700 font-medium">Sesiones conjuntas en línea</span>
               </div>
             </div>
           </div>
 
-          <a href="{{ url('/citas') }}?terapeuta=carlos-gomez" 
-             class="w-full text-center bg-salvia-600 hover:bg-salvia-700 text-white font-bold py-2.5 rounded-xl shadow-sm transition text-sm flex items-center justify-center gap-2">
-            <i class="fa-regular fa-calendar-check"></i>
-            <span>Agendar con Lic. Carlos</span>
+          <a href="{{ url('/contacto') }}" 
+             class="w-full text-center bg-salvia-600 hover:bg-salvia-700 text-white font-bold py-3 rounded-xl shadow-sm transition text-sm sm:text-base flex items-center justify-center gap-2">
+            <i class="fa-solid fa-envelope"></i>
+            <span>Contactar con Lic. Carlos</span>
           </a>
         </div>
 
         <!-- Especialista 3: Dra. Sofía Valenzuela (Psiquiatra) -->
-        <div class="therapist-card bg-white rounded-3xl p-7 shadow-sm hover:shadow-tarjeta border border-slate-200/60 transition-all duration-300 flex flex-col justify-between"
+        <div class="therapist-card bg-white rounded-3xl p-8 shadow-sm hover:shadow-tarjeta border border-slate-200/60 transition-all duration-300 flex flex-col justify-between"
              data-especialidad="psiquiatria"
              data-modalidad="presencial">
           <div>
@@ -185,45 +185,45 @@
               </div>
               <div>
                 <h3 class="text-lg font-bold text-slate-800 leading-snug">Dra. Sofía Valenzuela</h3>
-                <p class="text-xs font-semibold text-teal-700">Médico Especialista en Psiquiatría</p>
-                <span class="inline-block mt-1 text-[11px] bg-slate-100 text-slate-600 px-2 py-0.5 rounded-md font-mono">
+                <p class="text-sm font-semibold text-teal-700">Médico Especialista en Psiquiatría</p>
+                <span class="inline-block mt-1 text-xs bg-slate-100 text-slate-600 px-2.5 py-0.5 rounded-md font-mono tracking-wider">
                   Céd. Médica 5129482
                 </span>
               </div>
             </div>
 
-            <div class="mb-4">
-              <span class="text-xs font-bold text-slate-500 uppercase tracking-wider block mb-1">Enfoque:</span>
-              <p class="text-xs font-medium text-slate-700 bg-arena-50 p-2.5 rounded-xl border border-slate-100">
+            <div class="mb-5">
+              <span class="text-xs font-bold text-slate-500 uppercase tracking-wider block mb-1.5">Enfoque:</span>
+              <p class="text-sm font-medium text-slate-700 leading-relaxed bg-arena-50 p-3.5 rounded-xl border border-slate-100">
                 Trastornos del estado de ánimo, psicofarmacología responsable y manejo integral.
               </p>
             </div>
 
-            <div class="space-y-1.5 text-xs text-slate-600 mb-6">
-              <div class="flex items-center gap-2">
+            <div class="space-y-2 text-sm text-slate-600 leading-relaxed mb-6">
+              <div class="flex items-center gap-2.5">
                 <i class="fa-solid fa-location-dot text-teal-600 w-4"></i>
                 <span>CUTONALA (Presencial)</span>
               </div>
-              <div class="flex items-center gap-2">
+              <div class="flex items-center gap-2.5">
                 <i class="fa-regular fa-clock text-teal-600 w-4"></i>
                 <span>Mié a Vie: 11:00 - 19:00 hrs</span>
               </div>
-              <div class="flex items-center gap-2">
+              <div class="flex items-center gap-2.5">
                 <i class="fa-solid fa-stethoscope text-teal-600 w-4"></i>
                 <span>Evaluación médica inicial de 60 min</span>
               </div>
             </div>
           </div>
 
-          <a href="{{ url('/citas') }}?terapeuta=sofia-valenzuela" 
-             class="w-full text-center bg-teal-700 hover:bg-teal-800 text-white font-bold py-2.5 rounded-xl shadow-sm transition text-sm flex items-center justify-center gap-2">
-            <i class="fa-regular fa-calendar-check"></i>
-            <span>Agendar con Dra. Sofía</span>
+          <a href="{{ url('/contacto') }}" 
+             class="w-full text-center bg-teal-700 hover:bg-teal-800 text-white font-bold py-3 rounded-xl shadow-sm transition text-sm sm:text-base flex items-center justify-center gap-2">
+            <i class="fa-solid fa-envelope"></i>
+            <span>Contactar con Dra. Sofía</span>
           </a>
         </div>
 
         <!-- Especialista 4: Mtro. Alejandro Morales -->
-        <div class="therapist-card bg-white rounded-3xl p-7 shadow-sm hover:shadow-tarjeta border border-slate-200/60 transition-all duration-300 flex flex-col justify-between"
+        <div class="therapist-card bg-white rounded-3xl p-8 shadow-sm hover:shadow-tarjeta border border-slate-200/60 transition-all duration-300 flex flex-col justify-between"
              data-especialidad="ansiedad"
              data-modalidad="online,presencial">
           <div>
@@ -236,45 +236,45 @@
               </div>
               <div>
                 <h3 class="text-lg font-bold text-slate-800 leading-snug">Mtro. Alejandro Morales</h3>
-                <p class="text-xs font-semibold text-calma-600">Neuropsicólogo &amp; Terapeuta ACT</p>
-                <span class="inline-block mt-1 text-[11px] bg-slate-100 text-slate-600 px-2 py-0.5 rounded-md font-mono">
+                <p class="text-sm font-semibold text-calma-600">Neuropsicólogo &amp; Terapeuta ACT</p>
+                <span class="inline-block mt-1 text-xs bg-slate-100 text-slate-600 px-2.5 py-0.5 rounded-md font-mono tracking-wider">
                   Céd. Prof. 7418529
                 </span>
               </div>
             </div>
 
-            <div class="mb-4">
-              <span class="text-xs font-bold text-slate-500 uppercase tracking-wider block mb-1">Enfoque:</span>
-              <p class="text-xs font-medium text-slate-700 bg-arena-50 p-2.5 rounded-xl border border-slate-100">
+            <div class="mb-5">
+              <span class="text-xs font-bold text-slate-500 uppercase tracking-wider block mb-1.5">Enfoque:</span>
+              <p class="text-sm font-medium text-slate-700 leading-relaxed bg-arena-50 p-3.5 rounded-xl border border-slate-100">
                 Terapia de Aceptación y Compromiso (ACT), estrés crónico, burnout y mindfulness.
               </p>
             </div>
 
-            <div class="space-y-1.5 text-xs text-slate-600 mb-6">
-              <div class="flex items-center gap-2">
+            <div class="space-y-2 text-sm text-slate-600 leading-relaxed mb-6">
+              <div class="flex items-center gap-2.5">
                 <i class="fa-solid fa-location-dot text-calma-500 w-4"></i>
                 <span>CUTONALA &amp; En Línea</span>
               </div>
-              <div class="flex items-center gap-2">
+              <div class="flex items-center gap-2.5">
                 <i class="fa-regular fa-clock text-calma-500 w-4"></i>
                 <span>Lun a Vie: 14:00 - 21:00 hrs</span>
               </div>
-              <div class="flex items-center gap-2">
+              <div class="flex items-center gap-2.5">
                 <i class="fa-solid fa-head-side-virus text-calma-500 w-4"></i>
                 <span>Especialista en profesionales de alta exigencia</span>
               </div>
             </div>
           </div>
 
-          <a href="{{ url('/citas') }}?terapeuta=alejandro-morales" 
-             class="w-full text-center bg-calma-500 hover:bg-calma-600 text-white font-bold py-2.5 rounded-xl shadow-sm transition text-sm flex items-center justify-center gap-2">
-            <i class="fa-regular fa-calendar-check"></i>
-            <span>Agendar con Mtro. Alejandro</span>
+          <a href="{{ url('/contacto') }}" 
+             class="w-full text-center bg-calma-500 hover:bg-calma-600 text-white font-bold py-3 rounded-xl shadow-sm transition text-sm sm:text-base flex items-center justify-center gap-2">
+            <i class="fa-solid fa-envelope"></i>
+            <span>Contactar con Mtro. Alejandro</span>
           </a>
         </div>
 
         <!-- Especialista 5: Lic. Elena Rivas -->
-        <div class="therapist-card bg-white rounded-3xl p-7 shadow-sm hover:shadow-tarjeta border border-slate-200/60 transition-all duration-300 flex flex-col justify-between"
+        <div class="therapist-card bg-white rounded-3xl p-8 shadow-sm hover:shadow-tarjeta border border-slate-200/60 transition-all duration-300 flex flex-col justify-between"
              data-especialidad="infantil"
              data-modalidad="online,presencial">
           <div>
@@ -287,40 +287,40 @@
               </div>
               <div>
                 <h3 class="text-lg font-bold text-slate-800 leading-snug">Lic. Elena Rivas</h3>
-                <p class="text-xs font-semibold text-lavanda-600">Psicóloga Infantil y de Adolescentes</p>
-                <span class="inline-block mt-1 text-[11px] bg-slate-100 text-slate-600 px-2 py-0.5 rounded-md font-mono">
+                <p class="text-sm font-semibold text-lavanda-600">Psicóloga Infantil y de Adolescentes</p>
+                <span class="inline-block mt-1 text-xs bg-slate-100 text-slate-600 px-2.5 py-0.5 rounded-md font-mono tracking-wider">
                   Céd. Prof. 6549821
                 </span>
               </div>
             </div>
 
-            <div class="mb-4">
-              <span class="text-xs font-bold text-slate-500 uppercase tracking-wider block mb-1">Enfoque:</span>
-              <p class="text-xs font-medium text-slate-700 bg-arena-50 p-2.5 rounded-xl border border-slate-100">
+            <div class="mb-5">
+              <span class="text-xs font-bold text-slate-500 uppercase tracking-wider block mb-1.5">Enfoque:</span>
+              <p class="text-sm font-medium text-slate-700 leading-relaxed bg-arena-50 p-3.5 rounded-xl border border-slate-100">
                 Terapia de juego, adaptación escolar, manejo del miedo y orientación a padres.
               </p>
             </div>
 
-            <div class="space-y-1.5 text-xs text-slate-600 mb-6">
-              <div class="flex items-center gap-2">
+            <div class="space-y-2 text-sm text-slate-600 leading-relaxed mb-6">
+              <div class="flex items-center gap-2.5">
                 <i class="fa-solid fa-location-dot text-lavanda-500 w-4"></i>
                 <span>CUTONALA &amp; Consultas Virtuales de Orientación</span>
               </div>
-              <div class="flex items-center gap-2">
+              <div class="flex items-center gap-2.5">
                 <i class="fa-regular fa-clock text-lavanda-500 w-4"></i>
                 <span>Lun a Vie: 09:00 - 15:00 hrs</span>
               </div>
-              <div class="flex items-center gap-2">
+              <div class="flex items-center gap-2.5">
                 <i class="fa-solid fa-puzzle-piece text-lavanda-500 w-4"></i>
                 <span>Espacio adaptado para niñas, niños y jóvenes</span>
               </div>
             </div>
           </div>
 
-          <a href="{{ url('/citas') }}?terapeuta=elena-rivas" 
-             class="w-full text-center bg-lavanda-500 hover:bg-lavanda-600 text-white font-bold py-2.5 rounded-xl shadow-sm transition text-sm flex items-center justify-center gap-2">
-            <i class="fa-regular fa-calendar-check"></i>
-            <span>Agendar con Lic. Elena</span>
+          <a href="{{ url('/contacto') }}" 
+             class="w-full text-center bg-lavanda-500 hover:bg-lavanda-600 text-white font-bold py-3 rounded-xl shadow-sm transition text-sm sm:text-base flex items-center justify-center gap-2">
+            <i class="fa-solid fa-envelope"></i>
+            <span>Contactar con Lic. Elena</span>
           </a>
         </div>
 
@@ -332,8 +332,8 @@
           <i class="fa-solid fa-user-slash"></i>
         </div>
         <h3 class="text-lg font-bold text-slate-800 mb-1">No se encontraron especialistas con estos criterios</h3>
-        <p class="text-sm text-slate-500 mb-4">Prueba seleccionando "Todas las Especialidades" o "Cualquier Modalidad".</p>
-        <button id="btn-reset-filters-empty" class="bg-calma-500 text-white font-bold px-4 py-2 rounded-xl text-xs hover:bg-calma-600 transition">
+        <p class="text-base text-slate-500 mb-4">Prueba seleccionando "Todas las Especialidades" o "Cualquier Modalidad".</p>
+        <button id="btn-reset-filters-empty" class="bg-calma-500 text-white font-bold px-5 py-2.5 rounded-xl text-sm hover:bg-calma-600 transition cursor-pointer">
           Ver todos los especialistas
         </button>
       </div>

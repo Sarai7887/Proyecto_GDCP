@@ -31,13 +31,13 @@ Route::get('/equipo', function () {
     return view('terapeutas');
 });
 
-// 4. Agendar Cita / Sesión
+// 4. Redirecciones de citas/agendar hacia Contacto
 Route::get('/citas', function () {
-    return view('citas');
-})->name('citas');
+    return redirect('/contacto');
+});
 
 Route::get('/agendar', function () {
-    return redirect('/citas');
+    return redirect('/contacto');
 });
 
 // 5. Guía del Paciente (Primera Sesión y Horarios)
@@ -50,8 +50,8 @@ Route::get('/primer-paso', function () {
 });
 
 Route::get('/nosotros', function () {
-    return redirect('/guia-paciente');
-});
+    return view('nosotros');
+})->name('nosotros');
 
 // 6. Recursos, Ejercicios de Calma y Artículos
 Route::get('/recursos', function () {
@@ -84,3 +84,5 @@ Route::get('/locaciones', function () {
 Route::get('/politicas', function () {
     return view('politicas');
 })->name('politicas');
+
+Route::view('/bootstrap', 'bootstrap');

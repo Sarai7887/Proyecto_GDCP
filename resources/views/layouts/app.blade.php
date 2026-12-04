@@ -95,6 +95,11 @@
       animation: pulseCalm 6s ease-in-out infinite;
     }
 
+    /* Clase explícita para ocultar elementos en filtrado JS */
+    .oculto {
+      display: none !important;
+    }
+
     /* Scrollbar sutil y amigable */
     ::-webkit-scrollbar {
       width: 8px;
@@ -113,7 +118,7 @@
 
   @stack('styles')
 </head>
-<body class="bg-arena-50 text-slate-800 flex flex-col min-h-screen selection:bg-calma-100 selection:text-calma-800">
+<body class="bg-arena-50 text-slate-800 text-base leading-relaxed flex flex-col min-h-screen selection:bg-calma-100 selection:text-calma-800">
 
   <!-- Header con Barra de Crisis 24/7 y Navegación Principal -->
   @include('includes.header')

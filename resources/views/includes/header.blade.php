@@ -1,57 +1,58 @@
 <!-- Header y Barra de Navegación Principal -->
-<header class="bg-white/95 backdrop-blur-md border-b border-slate-100 sticky top-0 z-50 shadow-sm transition-all duration-300">
+<header class="bg-white/95 backdrop-blur-md border-b border-slate-200/80 sticky top-0 z-50 shadow-xs transition-all duration-300">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="flex justify-between items-center h-20">
       
       <!-- Logo de la Plataforma -->
-      <a href="{{ url('/') }}" class="flex items-center gap-3 group focus:outline-none" aria-label="MentalHealth & Care Inicio">
-        <img src="{{ asset('img/logo.svg') }}" alt="MentalHealth & Care" class="h-12 w-auto transition-transform duration-300 group-hover:scale-105">
+      <a href="{{ url('/') }}" class="flex items-center gap-3 group focus:outline-none shrink-0" aria-label="MentalHealth & Care Inicio">
+        <img src="{{ asset('img/logo.svg') }}" alt="MentalHealth & Care" class="h-11 w-auto transition-transform duration-300 group-hover:scale-105">
       </a>
 
-      <!-- Menú de Navegación Escritorio -->
-      <nav class="hidden lg:flex items-center gap-6 xl:gap-8" aria-label="Navegación Principal">
+      <!-- Menú de Navegación Escritorio (Alineación perfecta en una sola línea) -->
+      <nav class="hidden lg:flex items-center h-full gap-1 xl:gap-2.5" aria-label="Navegación Principal">
+        
         <a href="{{ url('/') }}" 
-           class="text-sm font-semibold tracking-wide transition-colors duration-200 py-2 border-b-2 {{ Request::is('/') ? 'text-calma-600 border-calma-600' : 'text-slate-600 hover:text-calma-600 border-transparent' }}">
-          INICIO
+           class="h-full flex items-center px-3 xl:px-3.5 text-sm xl:text-base font-semibold tracking-normal transition-all duration-200 whitespace-nowrap border-b-2 {{ Request::is('/') ? 'text-calma-600 border-calma-600 font-bold' : 'text-slate-600 hover:text-calma-600 border-transparent hover:border-slate-200' }}">
+          Inicio
+        </a>
+
+        <a href="{{ url('/nosotros') }}" 
+           class="h-full flex items-center px-3 xl:px-3.5 text-sm xl:text-base font-semibold tracking-normal transition-all duration-200 whitespace-nowrap border-b-2 {{ Request::is('nosotros') ? 'text-calma-600 border-calma-600 font-bold' : 'text-slate-600 hover:text-calma-600 border-transparent hover:border-slate-200' }}">
+          Nosotros
         </a>
 
         <a href="{{ url('/servicios') }}" 
-           class="text-sm font-semibold tracking-wide transition-colors duration-200 py-2 border-b-2 {{ Request::is('servicios') || Request::is('especialidades') ? 'text-calma-600 border-calma-600' : 'text-slate-600 hover:text-calma-600 border-transparent' }}">
-          SERVICIOS
+           class="h-full flex items-center px-3 xl:px-3.5 text-sm xl:text-base font-semibold tracking-normal transition-all duration-200 whitespace-nowrap border-b-2 {{ Request::is('servicios') || Request::is('especialidades') ? 'text-calma-600 border-calma-600 font-bold' : 'text-slate-600 hover:text-calma-600 border-transparent hover:border-slate-200' }}">
+          Servicios
         </a>
 
         <a href="{{ url('/terapeutas') }}" 
-           class="text-sm font-semibold tracking-wide transition-colors duration-200 py-2 border-b-2 {{ Request::is('terapeutas') || Request::is('equipo') ? 'text-calma-600 border-calma-600' : 'text-slate-600 hover:text-calma-600 border-transparent' }}">
-          ESPECIALISTAS
+           class="h-full flex items-center px-3 xl:px-3.5 text-sm xl:text-base font-semibold tracking-normal transition-all duration-200 whitespace-nowrap border-b-2 {{ Request::is('terapeutas') || Request::is('equipo') ? 'text-calma-600 border-calma-600 font-bold' : 'text-slate-600 hover:text-calma-600 border-transparent hover:border-slate-200' }}">
+          Especialistas
         </a>
 
         <a href="{{ url('/guia-paciente') }}" 
-           class="text-sm font-semibold tracking-wide transition-colors duration-200 py-2 border-b-2 {{ Request::is('guia-paciente') || Request::is('primer-paso') ? 'text-calma-600 border-calma-600' : 'text-slate-600 hover:text-calma-600 border-transparent' }}">
-          GUÍA DEL PACIENTE
+           class="h-full flex items-center px-3 xl:px-3.5 text-sm xl:text-base font-semibold tracking-normal transition-all duration-200 whitespace-nowrap border-b-2 {{ Request::is('guia-paciente') || Request::is('primer-paso') ? 'text-calma-600 border-calma-600 font-bold' : 'text-slate-600 hover:text-calma-600 border-transparent hover:border-slate-200' }}">
+          Guía Paciente
         </a>
 
         <a href="{{ url('/recursos') }}" 
-           class="text-sm font-semibold tracking-wide transition-colors duration-200 py-2 border-b-2 {{ Request::is('recursos') || Request::is('blog') ? 'text-calma-600 border-calma-600' : 'text-slate-600 hover:text-calma-600 border-transparent' }}">
-          RECURSOS & CALMA
+           class="h-full flex items-center px-3 xl:px-3.5 text-sm xl:text-base font-semibold tracking-normal transition-all duration-200 whitespace-nowrap border-b-2 {{ Request::is('recursos') || Request::is('blog') ? 'text-calma-600 border-calma-600 font-bold' : 'text-slate-600 hover:text-calma-600 border-transparent hover:border-slate-200' }}">
+          Recursos
         </a>
 
         <a href="{{ url('/preguntas') }}" 
-           class="text-sm font-semibold tracking-wide transition-colors duration-200 py-2 border-b-2 {{ Request::is('preguntas') || Request::is('faqs') ? 'text-calma-600 border-calma-600' : 'text-slate-600 hover:text-calma-600 border-transparent' }}">
-          FAQS
-        </a>
-
-        <a href="{{ url('/contacto') }}" 
-           class="text-sm font-semibold tracking-wide transition-colors duration-200 py-2 border-b-2 {{ Request::is('contacto') ? 'text-calma-600 border-calma-600' : 'text-slate-600 hover:text-calma-600 border-transparent' }}">
-          CONTACTO
+           class="h-full flex items-center px-3 xl:px-3.5 text-sm xl:text-base font-semibold tracking-normal transition-all duration-200 whitespace-nowrap border-b-2 {{ Request::is('preguntas') || Request::is('faqs') ? 'text-calma-600 border-calma-600 font-bold' : 'text-slate-600 hover:text-calma-600 border-transparent hover:border-slate-200' }}">
+          FAQs
         </a>
       </nav>
 
-      <!-- Botón de Llamada a la Acción (CTA) para Citas -->
-      <div class="hidden lg:flex items-center">
-        <a href="{{ url('/citas') }}" 
-           class="inline-flex items-center gap-2 bg-calma-500 hover:bg-calma-600 text-white font-semibold text-sm px-4 py-2 rounded-full shadow-sm hover:shadow transition-all duration-200 whitespace-nowrap">
-          <i class="fa-regular fa-calendar-check text-xs"></i>
-          <span>Consultar</span>
+      <!-- Botón de Llamada a la Acción (CTA) para Contacto -->
+      <div class="hidden lg:flex items-center shrink-0">
+        <a href="{{ url('/contacto') }}" 
+           class="inline-flex items-center gap-2 {{ Request::is('contacto') ? 'bg-calma-700 ring-2 ring-calma-300' : 'bg-calma-500 hover:bg-calma-600' }} text-white font-bold text-sm xl:text-base px-5 xl:px-6 py-2.5 rounded-full shadow-sm hover:shadow transition-all duration-200 whitespace-nowrap">
+          <i class="fa-solid fa-envelope text-sm"></i>
+          <span>Contacto</span>
         </a>
       </div>
 
@@ -76,6 +77,11 @@
     <a href="{{ url('/') }}" 
        class="block px-3 py-2.5 rounded-xl text-base font-semibold {{ Request::is('/') ? 'bg-calma-50 text-calma-600' : 'text-slate-700 hover:bg-slate-50' }}">
       <i class="fa-solid fa-house w-6 text-calma-500"></i> Inicio
+    </a>
+
+    <a href="{{ url('/nosotros') }}" 
+       class="block px-3 py-2.5 rounded-xl text-base font-semibold {{ Request::is('nosotros') ? 'bg-calma-50 text-calma-600' : 'text-slate-700 hover:bg-slate-50' }}">
+      <i class="fa-solid fa-users-viewfinder w-6 text-calma-500"></i> Quiénes Somos
     </a>
 
     <a href="{{ url('/servicios') }}" 
@@ -103,15 +109,10 @@
       <i class="fa-solid fa-circle-question w-6 text-calma-500"></i> Preguntas Frecuentes
     </a>
 
-    <a href="{{ url('/contacto') }}" 
-       class="block px-3 py-2.5 rounded-xl text-base font-semibold {{ Request::is('contacto') ? 'bg-calma-50 text-calma-600' : 'text-slate-700 hover:bg-slate-50' }}">
-      <i class="fa-solid fa-envelope w-6 text-calma-500"></i> Contacto y Clínicas
-    </a>
-
     <div class="pt-4 border-t border-slate-100">
-      <a href="{{ url('/citas') }}" 
-         class="w-full text-center bg-calma-500 hover:bg-calma-600 text-white font-semibold text-sm py-2.5 rounded-xl shadow-sm transition block">
-        <i class="fa-regular fa-calendar-check mr-2"></i> Consultar
+      <a href="{{ url('/contacto') }}" 
+         class="w-full text-center bg-calma-500 hover:bg-calma-600 text-white font-semibold text-base py-3 rounded-xl shadow-sm transition block">
+        <i class="fa-solid fa-envelope mr-2"></i> Contacto y Sedes
       </a>
     </div>
   </div>

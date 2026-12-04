@@ -36,6 +36,11 @@
             </a>
           </li>
           <li>
+            <a href="{{ url('/nosotros') }}" class="hover:text-calma-300 transition flex items-center gap-2">
+              <i class="fa-solid fa-angle-right text-xs text-calma-400"></i> Quiénes Somos
+            </a>
+          </li>
+          <li>
             <a href="{{ url('/servicios') }}" class="hover:text-calma-300 transition flex items-center gap-2">
               <i class="fa-solid fa-angle-right text-xs text-calma-400"></i> Servicios Terapéuticos
             </a>
@@ -46,8 +51,8 @@
             </a>
           </li>
           <li>
-            <a href="{{ url('/citas') }}" class="hover:text-calma-300 transition flex items-center gap-2">
-              <i class="fa-solid fa-angle-right text-xs text-calma-400"></i> Agendar una Sesión
+            <a href="{{ url('/contacto') }}" class="hover:text-calma-300 transition flex items-center gap-2">
+              <i class="fa-solid fa-angle-right text-xs text-calma-400"></i> Contacto y Sedes
             </a>
           </li>
           <li>
@@ -74,22 +79,22 @@
           <span class="w-2 h-2 rounded-full bg-calma-400"></span>
           Modalidades de Consulta
         </h4>
-        <p class="text-xs text-slate-400 mb-4 leading-relaxed">
+        <p class="text-sm text-slate-400 mb-4 leading-relaxed">
           Atención psicológica programada enfocada en tu bienestar integral con total flexibilidad y privacidad:
         </p>
         <div class="space-y-3">
-          <div class="p-3 bg-slate-800/80 rounded-xl border border-slate-700/80">
-            <span class="text-xs text-calma-300 font-semibold block flex items-center gap-1.5">
+          <div class="p-4 bg-slate-800/80 rounded-xl border border-slate-700/80">
+            <span class="text-sm text-calma-300 font-semibold block flex items-center gap-1.5">
               <i class="fa-solid fa-video text-calma-400"></i> Consulta en Línea
             </span>
-            <p class="text-[11px] text-slate-400 mt-1">Videollamadas privadas y cifradas desde la comodidad de tu hogar.</p>
+            <p class="text-sm text-slate-400 mt-1 leading-relaxed">Videollamadas privadas y cifradas desde la comodidad de tu hogar.</p>
           </div>
 
-          <div class="p-3 bg-slate-800/80 rounded-xl border border-slate-700/80">
-            <span class="text-xs text-salvia-300 font-semibold block flex items-center gap-1.5">
+          <div class="p-4 bg-slate-800/80 rounded-xl border border-slate-700/80">
+            <span class="text-sm text-salvia-300 font-semibold block flex items-center gap-1.5">
               <i class="fa-solid fa-location-dot text-salvia-400"></i> Consulta Presencial
             </span>
-            <p class="text-[11px] text-slate-400 mt-1">Consultorios en CUTONALA - Centro Universitario de Tonalá (UDG).</p>
+            <p class="text-sm text-slate-400 mt-1 leading-relaxed">Consultorios en CUTONALA - Centro Universitario de Tonalá (UDG).</p>
           </div>
         </div>
       </div>
@@ -100,20 +105,20 @@
           <span class="w-2 h-2 rounded-full bg-salvia-400"></span>
           Atención y Contacto
         </h4>
-        <ul class="space-y-3 text-sm text-slate-300">
+        <ul class="space-y-3.5 text-sm text-slate-300">
           <li class="flex items-start gap-2.5">
             <i class="fa-solid fa-clock text-calma-400 mt-1"></i>
             <div>
-              <span class="font-semibold block text-white text-xs">Horarios de Consultorio:</span>
-              <span class="text-xs text-slate-400">Lunes a Viernes: 08:00 - 20:00 hrs</span>
-              <span class="text-xs text-slate-400 block">Sábados: 09:00 - 15:00 hrs</span>
+              <span class="font-semibold block text-white text-sm">Horarios de Consultorio:</span>
+              <span class="text-sm text-slate-400">Lunes a Viernes: 08:00 - 20:00 hrs</span>
+              <span class="text-sm text-slate-400 block">Sábados: 09:00 - 15:00 hrs</span>
             </div>
           </li>
           <li class="flex items-start gap-2.5">
             <i class="fa-solid fa-envelope text-calma-400 mt-1"></i>
             <div>
-              <span class="font-semibold block text-white text-xs">Correo Electrónico:</span>
-              <a href="mailto:soporte@mentalhealthcare.com" class="text-xs text-slate-400 hover:text-white transition">
+              <span class="font-semibold block text-white text-sm">Correo Electrónico:</span>
+              <a href="mailto:soporte@mentalhealthcare.com" class="text-sm text-slate-400 hover:text-white transition">
                 soporte@mentalhealthcare.com
               </a>
             </div>
@@ -121,8 +126,8 @@
           <li class="flex items-start gap-2.5">
             <i class="fa-solid fa-user-shield text-salvia-400 mt-1"></i>
             <div>
-              <span class="font-semibold block text-white text-xs">Confidencialidad Médica:</span>
-              <span class="text-xs text-slate-400 leading-snug block">
+              <span class="font-semibold block text-white text-sm">Confidencialidad Médica:</span>
+              <span class="text-sm text-slate-400 leading-relaxed block">
                 Sesiones bajo secreto profesional y cifrado de datos clínicos.
               </span>
             </div>
@@ -133,17 +138,17 @@
     </div>
 
     <!-- Barra Inferior de Derechos y Aviso Legal -->
-    <div class="pt-8 border-t border-slate-800 text-xs text-slate-400 flex flex-col md:flex-row justify-between items-center gap-4 text-center md:text-left">
+    <div class="pt-8 border-t border-slate-800 text-sm text-slate-400 flex flex-col md:flex-row justify-between items-center gap-4 text-center md:text-left">
       <div>
         <p>&copy; {{ date('Y') }} <strong>MentalHealth & Care</strong>. Todos los derechos reservados. Desarrollado con vocación para el cuidado de la salud mental.</p>
-        <p class="text-[11px] text-slate-500 mt-1">Este portal es un entorno seguro de orientación y consulta terapéutica. No sustituye la intervención médica en salas de urgencias hospitalarias.</p>
+        <p class="text-sm text-slate-500 mt-1 leading-relaxed">Este portal es un entorno seguro de orientación y consulta terapéutica. No sustituye la intervención médica en salas de urgencias hospitalarias.</p>
       </div>
 
-      <div class="flex items-center gap-6">
-        <a href="{{ url('/politicas') }}" class="hover:text-calma-300 transition underline underline-offset-4">
+      <div class="flex items-center gap-6 shrink-0">
+        <a href="{{ url('/politicas') }}" class="hover:text-calma-300 transition underline underline-offset-4 text-sm">
           Aviso de Privacidad & NOM de Salud
         </a>
-        <a href="{{ url('/preguntas') }}" class="hover:text-calma-300 transition underline underline-offset-4">
+        <a href="{{ url('/preguntas') }}" class="hover:text-calma-300 transition underline underline-offset-4 text-sm">
           Términos de Servicio
         </a>
       </div>
